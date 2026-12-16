@@ -3,10 +3,10 @@
  * Instructor:Ara Kechiantz
  * HW 8
  * Description: Developping a program that:
-•	Reads as many test scores as the user wants from the keyboard (assuming at most 50 scores).
+â€¢	Reads as many test scores as the user wants from the keyboard (assuming at most 50 scores).
 o	Test scores should be whole numbers.
-•	You must validate user input; only positive numbers are valid.
-•	Prints the scores in 
+â€¢	You must validate user input; only positive numbers are valid.
+â€¢	Prints the scores in 
 o	original order
 o	sorted from high to low 
 o	the highest score
